@@ -1,4 +1,4 @@
 Employee Details
 Name: Shraddha
 Department: IT
-Salary: 30000
+Salary: 40000
